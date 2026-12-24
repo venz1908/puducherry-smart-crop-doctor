@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Crop Doctor
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+best_model.keras
+models/*.keras
+.DS_Store
+.streamlit/secrets.toml
+
+.env
+.env.*
+data/images/*/
+*.pem

@@ -1,0 +1,13 @@
+.stApp {
+    background: linear-gradient(180deg, rgba(232, 245, 233, 0.32), transparent 280px);
+}
+[data-testid="stMetric"] {
+    background: rgba(255,255,255,0.72);
+    border: 1px solid rgba(46,125,50,0.16);
+    padding: 14px;
+    border-radius: 14px;
+}
+.stButton > button[kind="primary"] {
+    border-radius: 10px;
+    font-weight: 650;
+}

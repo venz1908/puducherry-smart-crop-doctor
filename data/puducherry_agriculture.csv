@@ -1,0 +1,501 @@
+Record_ID,Crop_Name,Region,Average_Temperature_C,Humidity_Percent,Pest_Or_Disease,Pathogen_Type,Severity_Level,Recommended_Remedy,Model_Confidence
+REC_6000,Chilli,Villianur,36.4,84.9,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.836
+REC_6001,Chilli,Karaikal,28.7,86.3,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.936
+REC_6002,Banana,Oulgaret,34.4,85.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.824
+REC_6003,Tomato,Bahour,27.6,94.3,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.834
+REC_6004,Banana,Karaikal,34.1,71.2,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.847
+REC_6005,Banana,Puducherry Urban,38.6,90.2,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.836
+REC_6006,Banana,Karaikal,28.5,82.4,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.965
+REC_6007,Pulses (Black Gram / Green Gram),Karaikal,30.7,83.0,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.85
+REC_6008,Pulses (Black Gram / Green Gram),Karaikal,38.3,92.4,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.967
+REC_6009,Rice,Oulgaret,31.7,76.8,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.877
+REC_6010,Banana,Karaikal,30.3,77.4,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.823
+REC_6011,Rice,Karaikal,30.5,70.4,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.934
+REC_6012,Rice,Villianur,27.9,79.0,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.958
+REC_6013,Pulses (Black Gram / Green Gram),Puducherry Urban,27.8,77.8,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.937
+REC_6014,Tomato,Puducherry Urban,31.6,94.3,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.935
+REC_6015,Rice,Bahour,27.3,72.7,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.922
+REC_6016,Chilli,Karaikal,37.9,76.2,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.941
+REC_6017,Chilli,Villianur,35.3,92.0,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.867
+REC_6018,Banana,Karaikal,29.6,80.4,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.872
+REC_6019,Rice,Puducherry Urban,30.3,86.2,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.876
+REC_6020,Tomato,Puducherry Urban,32.8,87.3,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.859
+REC_6021,Rice,Karaikal,31.4,94.3,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.86
+REC_6022,Tomato,Puducherry Urban,28.8,94.9,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.976
+REC_6023,Chilli,Puducherry Urban,34.6,87.0,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.892
+REC_6024,Tomato,Villianur,29.9,90.1,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.977
+REC_6025,Rice,Puducherry Urban,30.8,74.7,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.915
+REC_6026,Banana,Villianur,35.5,90.2,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.835
+REC_6027,Rice,Bahour,37.1,86.9,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.853
+REC_6028,Tomato,Karaikal,29.1,94.6,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.862
+REC_6029,Banana,Oulgaret,37.8,85.8,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.876
+REC_6030,Banana,Puducherry Urban,34.7,72.1,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.964
+REC_6031,Tomato,Puducherry Urban,35.0,70.1,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.908
+REC_6032,Chilli,Puducherry Urban,29.1,70.5,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.849
+REC_6033,Rice,Puducherry Urban,33.5,82.7,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.86
+REC_6034,Tomato,Villianur,32.2,78.8,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.927
+REC_6035,Chilli,Karaikal,35.7,77.0,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.923
+REC_6036,Banana,Karaikal,32.6,77.0,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.94
+REC_6037,Chilli,Puducherry Urban,33.6,84.3,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.832
+REC_6038,Chilli,Puducherry Urban,30.8,74.2,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.97
+REC_6039,Tomato,Bahour,34.4,94.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.903
+REC_6040,Pulses (Black Gram / Green Gram),Puducherry Urban,37.2,73.4,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.908
+REC_6041,Pulses (Black Gram / Green Gram),Villianur,30.1,85.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.821
+REC_6042,Chilli,Karaikal,34.8,87.5,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.962
+REC_6043,Pulses (Black Gram / Green Gram),Bahour,32.3,86.8,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.845
+REC_6044,Pulses (Black Gram / Green Gram),Bahour,27.4,70.9,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.878
+REC_6045,Chilli,Puducherry Urban,36.9,76.8,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.893
+REC_6046,Banana,Villianur,34.6,88.2,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.903
+REC_6047,Rice,Villianur,32.3,72.0,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.974
+REC_6048,Banana,Oulgaret,27.7,92.9,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.858
+REC_6049,Chilli,Oulgaret,34.7,82.9,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.89
+REC_6050,Tomato,Karaikal,33.8,74.0,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.875
+REC_6051,Chilli,Puducherry Urban,30.7,94.5,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.823
+REC_6052,Chilli,Karaikal,29.1,80.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.919
+REC_6053,Banana,Bahour,30.1,70.4,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.9
+REC_6054,Chilli,Karaikal,34.4,93.6,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.959
+REC_6055,Banana,Karaikal,31.7,86.1,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.907
+REC_6056,Banana,Villianur,36.8,86.3,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.864
+REC_6057,Pulses (Black Gram / Green Gram),Oulgaret,28.1,87.1,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.871
+REC_6058,Pulses (Black Gram / Green Gram),Bahour,31.1,76.5,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.931
+REC_6059,Chilli,Villianur,37.5,88.4,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.865
+REC_6060,Chilli,Puducherry Urban,33.8,84.4,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.84
+REC_6061,Chilli,Karaikal,32.1,88.8,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.836
+REC_6062,Rice,Karaikal,36.9,78.0,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.882
+REC_6063,Chilli,Puducherry Urban,37.2,78.9,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.928
+REC_6064,Tomato,Bahour,34.6,81.2,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.873
+REC_6065,Chilli,Karaikal,38.4,89.5,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.969
+REC_6066,Pulses (Black Gram / Green Gram),Oulgaret,35.8,83.6,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.975
+REC_6067,Pulses (Black Gram / Green Gram),Bahour,34.4,72.5,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.932
+REC_6068,Rice,Bahour,37.7,73.7,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.857
+REC_6069,Rice,Karaikal,29.8,92.7,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.876
+REC_6070,Tomato,Oulgaret,31.5,87.6,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.873
+REC_6071,Chilli,Oulgaret,31.9,84.3,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.943
+REC_6072,Rice,Villianur,34.0,94.1,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.866
+REC_6073,Chilli,Bahour,27.1,94.2,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.963
+REC_6074,Tomato,Karaikal,27.9,83.8,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.904
+REC_6075,Rice,Puducherry Urban,34.5,84.6,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.827
+REC_6076,Pulses (Black Gram / Green Gram),Karaikal,28.3,78.4,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.923
+REC_6077,Banana,Bahour,30.2,79.0,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.893
+REC_6078,Rice,Puducherry Urban,31.9,85.1,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.841
+REC_6079,Chilli,Bahour,32.0,84.5,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.833
+REC_6080,Tomato,Oulgaret,29.0,80.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.897
+REC_6081,Tomato,Oulgaret,36.0,79.8,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.911
+REC_6082,Pulses (Black Gram / Green Gram),Puducherry Urban,32.0,76.8,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.958
+REC_6083,Chilli,Oulgaret,39.0,83.9,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.971
+REC_6084,Tomato,Puducherry Urban,29.9,75.1,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.864
+REC_6085,Rice,Puducherry Urban,36.1,71.2,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.824
+REC_6086,Pulses (Black Gram / Green Gram),Villianur,33.2,91.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.91
+REC_6087,Rice,Puducherry Urban,28.6,70.7,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.919
+REC_6088,Tomato,Villianur,37.8,85.4,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.917
+REC_6089,Tomato,Villianur,37.8,78.7,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.945
+REC_6090,Pulses (Black Gram / Green Gram),Villianur,35.4,89.9,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.955
+REC_6091,Banana,Karaikal,32.5,94.5,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.873
+REC_6092,Tomato,Villianur,27.9,73.2,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.844
+REC_6093,Banana,Puducherry Urban,37.8,81.8,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.848
+REC_6094,Tomato,Villianur,36.9,78.6,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.825
+REC_6095,Chilli,Puducherry Urban,31.3,92.4,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.873
+REC_6096,Rice,Bahour,36.6,85.7,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.96
+REC_6097,Rice,Bahour,37.4,72.1,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.978
+REC_6098,Banana,Bahour,36.0,70.9,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.934
+REC_6099,Banana,Oulgaret,37.4,78.9,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.837
+REC_6100,Banana,Bahour,33.8,91.0,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.906
+REC_6101,Rice,Oulgaret,34.1,87.0,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.9
+REC_6102,Pulses (Black Gram / Green Gram),Puducherry Urban,33.8,79.5,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.964
+REC_6103,Tomato,Villianur,38.8,85.1,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.836
+REC_6104,Tomato,Puducherry Urban,28.0,83.1,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.977
+REC_6105,Banana,Karaikal,38.0,70.1,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.899
+REC_6106,Rice,Bahour,33.7,84.3,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.943
+REC_6107,Banana,Villianur,29.4,88.4,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.933
+REC_6108,Tomato,Karaikal,30.8,84.8,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.893
+REC_6109,Pulses (Black Gram / Green Gram),Karaikal,29.4,87.1,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.842
+REC_6110,Rice,Puducherry Urban,34.1,81.8,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.876
+REC_6111,Chilli,Karaikal,38.6,73.1,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.97
+REC_6112,Tomato,Villianur,38.1,88.0,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.945
+REC_6113,Rice,Oulgaret,29.4,74.1,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.95
+REC_6114,Pulses (Black Gram / Green Gram),Karaikal,30.8,84.7,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.892
+REC_6115,Chilli,Puducherry Urban,36.0,82.6,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.964
+REC_6116,Chilli,Villianur,33.5,80.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.937
+REC_6117,Banana,Oulgaret,32.9,88.5,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.98
+REC_6118,Rice,Oulgaret,30.0,88.6,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.911
+REC_6119,Chilli,Villianur,36.1,72.6,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.881
+REC_6120,Banana,Oulgaret,33.5,82.2,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.944
+REC_6121,Tomato,Villianur,33.8,87.9,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.952
+REC_6122,Pulses (Black Gram / Green Gram),Villianur,28.8,84.7,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.918
+REC_6123,Tomato,Karaikal,28.2,93.0,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.824
+REC_6124,Rice,Karaikal,31.5,71.7,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.837
+REC_6125,Tomato,Puducherry Urban,28.4,94.6,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.84
+REC_6126,Rice,Villianur,34.1,80.0,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.874
+REC_6127,Rice,Oulgaret,34.2,72.9,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.958
+REC_6128,Pulses (Black Gram / Green Gram),Villianur,35.9,81.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.892
+REC_6129,Rice,Karaikal,32.0,92.9,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.913
+REC_6130,Banana,Bahour,35.0,74.5,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.844
+REC_6131,Chilli,Puducherry Urban,30.6,77.7,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.888
+REC_6132,Chilli,Puducherry Urban,27.4,81.8,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.831
+REC_6133,Pulses (Black Gram / Green Gram),Bahour,33.4,82.0,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.942
+REC_6134,Rice,Oulgaret,27.9,88.8,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.964
+REC_6135,Banana,Puducherry Urban,27.3,73.9,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.925
+REC_6136,Rice,Villianur,29.8,86.8,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.837
+REC_6137,Tomato,Villianur,34.8,76.0,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.859
+REC_6138,Banana,Karaikal,35.0,75.1,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.963
+REC_6139,Rice,Oulgaret,27.3,74.5,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.887
+REC_6140,Rice,Oulgaret,31.1,76.5,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.914
+REC_6141,Banana,Oulgaret,31.1,89.3,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.958
+REC_6142,Banana,Bahour,36.2,73.5,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.898
+REC_6143,Pulses (Black Gram / Green Gram),Villianur,33.1,88.5,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.884
+REC_6144,Tomato,Karaikal,28.6,92.5,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.929
+REC_6145,Chilli,Bahour,33.9,76.9,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.924
+REC_6146,Banana,Oulgaret,27.1,73.4,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.96
+REC_6147,Banana,Oulgaret,35.0,74.4,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.887
+REC_6148,Pulses (Black Gram / Green Gram),Bahour,29.0,88.5,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.917
+REC_6149,Chilli,Oulgaret,37.0,80.9,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.935
+REC_6150,Pulses (Black Gram / Green Gram),Oulgaret,32.8,76.7,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.846
+REC_6151,Tomato,Puducherry Urban,33.0,84.9,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.943
+REC_6152,Rice,Puducherry Urban,31.2,80.3,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.916
+REC_6153,Tomato,Villianur,27.9,70.1,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.821
+REC_6154,Tomato,Oulgaret,28.1,92.9,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.972
+REC_6155,Banana,Villianur,35.8,90.2,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.931
+REC_6156,Pulses (Black Gram / Green Gram),Puducherry Urban,34.8,87.3,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.927
+REC_6157,Rice,Bahour,33.8,92.9,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.932
+REC_6158,Tomato,Bahour,32.1,89.9,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.829
+REC_6159,Pulses (Black Gram / Green Gram),Villianur,36.9,70.9,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.857
+REC_6160,Chilli,Bahour,37.6,83.3,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.885
+REC_6161,Banana,Oulgaret,34.9,88.4,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.888
+REC_6162,Pulses (Black Gram / Green Gram),Villianur,37.4,70.5,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.905
+REC_6163,Tomato,Karaikal,27.6,72.2,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.897
+REC_6164,Rice,Bahour,28.1,78.4,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.937
+REC_6165,Tomato,Oulgaret,31.3,77.2,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.857
+REC_6166,Rice,Oulgaret,38.9,80.7,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.929
+REC_6167,Tomato,Bahour,36.6,76.5,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.977
+REC_6168,Chilli,Bahour,29.0,94.8,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.971
+REC_6169,Tomato,Oulgaret,28.4,71.2,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.826
+REC_6170,Tomato,Oulgaret,27.7,94.2,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.968
+REC_6171,Rice,Oulgaret,30.1,82.9,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.979
+REC_6172,Tomato,Oulgaret,29.7,83.4,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.913
+REC_6173,Tomato,Puducherry Urban,31.7,76.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.827
+REC_6174,Banana,Bahour,36.7,86.4,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.834
+REC_6175,Tomato,Oulgaret,27.6,83.3,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.838
+REC_6176,Chilli,Oulgaret,37.2,82.4,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.915
+REC_6177,Tomato,Bahour,33.5,91.6,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.903
+REC_6178,Rice,Villianur,37.4,87.7,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.932
+REC_6179,Banana,Villianur,36.0,74.0,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.959
+REC_6180,Pulses (Black Gram / Green Gram),Bahour,36.8,75.7,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.82
+REC_6181,Chilli,Oulgaret,30.1,74.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.872
+REC_6182,Rice,Bahour,34.6,83.5,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.837
+REC_6183,Rice,Bahour,31.1,85.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.836
+REC_6184,Banana,Karaikal,27.8,77.5,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.831
+REC_6185,Rice,Bahour,27.9,91.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.928
+REC_6186,Banana,Villianur,28.6,89.0,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.824
+REC_6187,Tomato,Bahour,27.0,74.0,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.971
+REC_6188,Chilli,Puducherry Urban,29.0,89.9,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.855
+REC_6189,Banana,Villianur,30.3,93.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.889
+REC_6190,Chilli,Villianur,38.6,89.0,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.87
+REC_6191,Banana,Bahour,29.6,70.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.879
+REC_6192,Tomato,Karaikal,29.2,91.7,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.943
+REC_6193,Banana,Villianur,36.6,77.4,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.975
+REC_6194,Rice,Puducherry Urban,34.3,76.2,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.856
+REC_6195,Chilli,Oulgaret,34.1,80.8,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.844
+REC_6196,Pulses (Black Gram / Green Gram),Bahour,32.8,85.0,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.931
+REC_6197,Banana,Puducherry Urban,27.5,82.0,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.859
+REC_6198,Banana,Karaikal,31.2,89.4,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.832
+REC_6199,Rice,Puducherry Urban,31.2,70.8,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.884
+REC_6200,Pulses (Black Gram / Green Gram),Bahour,36.6,75.0,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.837
+REC_6201,Chilli,Villianur,37.8,84.9,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.918
+REC_6202,Pulses (Black Gram / Green Gram),Karaikal,37.5,87.9,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.874
+REC_6203,Tomato,Karaikal,33.6,84.9,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.897
+REC_6204,Banana,Bahour,32.3,88.1,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.924
+REC_6205,Chilli,Villianur,29.6,94.4,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.849
+REC_6206,Tomato,Karaikal,33.7,88.0,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.979
+REC_6207,Tomato,Villianur,28.0,80.1,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.887
+REC_6208,Banana,Puducherry Urban,37.4,88.2,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.888
+REC_6209,Banana,Karaikal,36.2,82.6,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.902
+REC_6210,Banana,Bahour,35.7,82.2,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.964
+REC_6211,Tomato,Villianur,30.4,79.0,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.895
+REC_6212,Rice,Villianur,36.3,80.1,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.921
+REC_6213,Chilli,Oulgaret,27.8,80.9,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.885
+REC_6214,Banana,Bahour,28.1,86.3,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.884
+REC_6215,Chilli,Oulgaret,30.9,89.3,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.975
+REC_6216,Pulses (Black Gram / Green Gram),Villianur,32.3,78.3,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.927
+REC_6217,Rice,Oulgaret,30.0,85.4,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.847
+REC_6218,Banana,Puducherry Urban,34.3,78.9,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.945
+REC_6219,Banana,Karaikal,33.5,70.9,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.84
+REC_6220,Banana,Bahour,27.5,73.1,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.969
+REC_6221,Rice,Puducherry Urban,34.0,87.2,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.897
+REC_6222,Tomato,Bahour,30.9,94.3,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.861
+REC_6223,Pulses (Black Gram / Green Gram),Karaikal,33.4,73.1,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.843
+REC_6224,Pulses (Black Gram / Green Gram),Karaikal,35.1,94.2,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.928
+REC_6225,Pulses (Black Gram / Green Gram),Puducherry Urban,37.1,93.6,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.9
+REC_6226,Pulses (Black Gram / Green Gram),Puducherry Urban,27.4,93.3,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.928
+REC_6227,Chilli,Oulgaret,33.9,78.7,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.917
+REC_6228,Rice,Puducherry Urban,38.9,88.8,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.866
+REC_6229,Banana,Bahour,31.8,78.2,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.949
+REC_6230,Chilli,Puducherry Urban,30.8,91.7,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.867
+REC_6231,Chilli,Puducherry Urban,31.4,79.9,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.882
+REC_6232,Rice,Puducherry Urban,33.5,81.1,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.914
+REC_6233,Pulses (Black Gram / Green Gram),Puducherry Urban,31.6,91.6,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.897
+REC_6234,Chilli,Bahour,28.3,73.7,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.859
+REC_6235,Tomato,Bahour,35.6,83.0,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.889
+REC_6236,Banana,Puducherry Urban,34.9,79.5,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.897
+REC_6237,Pulses (Black Gram / Green Gram),Oulgaret,34.4,83.1,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.969
+REC_6238,Tomato,Bahour,34.3,87.9,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.886
+REC_6239,Tomato,Karaikal,29.2,83.1,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.837
+REC_6240,Chilli,Bahour,38.0,80.6,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.951
+REC_6241,Chilli,Bahour,28.3,70.1,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.902
+REC_6242,Rice,Bahour,29.5,85.3,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.954
+REC_6243,Pulses (Black Gram / Green Gram),Villianur,36.4,76.9,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.888
+REC_6244,Rice,Bahour,36.2,73.7,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.844
+REC_6245,Tomato,Karaikal,37.4,75.4,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.824
+REC_6246,Banana,Villianur,29.8,79.8,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.899
+REC_6247,Tomato,Oulgaret,35.1,81.1,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.936
+REC_6248,Banana,Villianur,34.2,78.4,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.944
+REC_6249,Chilli,Puducherry Urban,34.1,80.0,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.875
+REC_6250,Chilli,Puducherry Urban,37.0,86.7,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.922
+REC_6251,Tomato,Karaikal,30.9,78.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.979
+REC_6252,Rice,Villianur,35.8,81.6,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.91
+REC_6253,Chilli,Oulgaret,34.6,88.9,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.886
+REC_6254,Banana,Puducherry Urban,30.6,94.5,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.881
+REC_6255,Tomato,Oulgaret,35.8,89.2,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.927
+REC_6256,Pulses (Black Gram / Green Gram),Puducherry Urban,34.3,82.7,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.83
+REC_6257,Rice,Bahour,31.1,79.5,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.858
+REC_6258,Tomato,Villianur,31.8,81.2,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.903
+REC_6259,Tomato,Karaikal,37.2,75.2,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.839
+REC_6260,Chilli,Villianur,35.1,83.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.843
+REC_6261,Rice,Oulgaret,27.3,73.8,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.973
+REC_6262,Pulses (Black Gram / Green Gram),Puducherry Urban,33.9,82.0,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.917
+REC_6263,Chilli,Karaikal,33.0,80.0,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.879
+REC_6264,Pulses (Black Gram / Green Gram),Karaikal,28.6,94.1,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.975
+REC_6265,Chilli,Karaikal,32.3,72.6,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.855
+REC_6266,Banana,Villianur,31.6,84.1,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.854
+REC_6267,Pulses (Black Gram / Green Gram),Oulgaret,34.4,77.4,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.847
+REC_6268,Rice,Karaikal,30.6,72.5,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.83
+REC_6269,Banana,Puducherry Urban,29.8,75.5,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.925
+REC_6270,Chilli,Karaikal,31.9,86.4,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.904
+REC_6271,Chilli,Oulgaret,27.1,80.4,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.823
+REC_6272,Pulses (Black Gram / Green Gram),Bahour,29.3,85.5,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.953
+REC_6273,Chilli,Oulgaret,36.6,94.0,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.838
+REC_6274,Tomato,Oulgaret,37.1,72.5,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.844
+REC_6275,Banana,Bahour,32.7,79.4,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.894
+REC_6276,Pulses (Black Gram / Green Gram),Oulgaret,28.6,72.6,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.971
+REC_6277,Banana,Oulgaret,30.4,93.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.945
+REC_6278,Tomato,Bahour,31.6,81.3,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.962
+REC_6279,Tomato,Oulgaret,35.8,82.8,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.827
+REC_6280,Tomato,Puducherry Urban,27.9,71.8,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.973
+REC_6281,Pulses (Black Gram / Green Gram),Karaikal,31.2,89.4,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.85
+REC_6282,Pulses (Black Gram / Green Gram),Oulgaret,33.6,90.8,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.888
+REC_6283,Rice,Puducherry Urban,38.7,86.7,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.861
+REC_6284,Rice,Puducherry Urban,38.5,82.0,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.872
+REC_6285,Banana,Villianur,38.8,85.0,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.94
+REC_6286,Pulses (Black Gram / Green Gram),Villianur,27.5,72.8,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.835
+REC_6287,Banana,Bahour,34.4,93.6,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.839
+REC_6288,Rice,Oulgaret,30.4,90.4,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.955
+REC_6289,Pulses (Black Gram / Green Gram),Oulgaret,36.1,81.5,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.937
+REC_6290,Tomato,Villianur,30.2,83.5,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.837
+REC_6291,Banana,Villianur,38.6,82.2,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.875
+REC_6292,Chilli,Oulgaret,35.9,85.3,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.844
+REC_6293,Rice,Oulgaret,28.9,81.5,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.859
+REC_6294,Tomato,Puducherry Urban,30.3,74.8,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.925
+REC_6295,Pulses (Black Gram / Green Gram),Oulgaret,35.8,85.4,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.877
+REC_6296,Rice,Karaikal,33.3,91.2,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.953
+REC_6297,Pulses (Black Gram / Green Gram),Oulgaret,31.4,78.2,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.869
+REC_6298,Chilli,Bahour,31.4,81.2,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.962
+REC_6299,Pulses (Black Gram / Green Gram),Oulgaret,35.0,70.0,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.825
+REC_6300,Banana,Puducherry Urban,31.7,80.1,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.902
+REC_6301,Chilli,Bahour,33.7,84.0,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.928
+REC_6302,Tomato,Karaikal,36.9,82.5,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.829
+REC_6303,Banana,Bahour,35.5,89.7,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.89
+REC_6304,Rice,Puducherry Urban,28.1,75.5,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.938
+REC_6305,Rice,Karaikal,30.6,74.3,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.899
+REC_6306,Banana,Villianur,35.9,93.8,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.91
+REC_6307,Pulses (Black Gram / Green Gram),Villianur,27.3,70.6,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.864
+REC_6308,Tomato,Oulgaret,36.4,71.4,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.856
+REC_6309,Chilli,Oulgaret,32.8,80.9,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.933
+REC_6310,Banana,Bahour,37.9,89.5,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.829
+REC_6311,Banana,Karaikal,31.8,93.1,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.822
+REC_6312,Pulses (Black Gram / Green Gram),Karaikal,30.3,76.9,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.976
+REC_6313,Rice,Oulgaret,30.2,73.9,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.827
+REC_6314,Pulses (Black Gram / Green Gram),Villianur,28.7,83.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.876
+REC_6315,Tomato,Karaikal,28.5,92.1,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.952
+REC_6316,Chilli,Bahour,38.8,73.6,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.851
+REC_6317,Tomato,Villianur,38.7,85.2,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.838
+REC_6318,Chilli,Karaikal,32.0,72.2,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.907
+REC_6319,Chilli,Bahour,31.8,83.6,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.908
+REC_6320,Pulses (Black Gram / Green Gram),Puducherry Urban,32.1,73.5,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.855
+REC_6321,Pulses (Black Gram / Green Gram),Villianur,34.8,83.6,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.902
+REC_6322,Tomato,Bahour,38.7,89.8,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.874
+REC_6323,Banana,Bahour,31.0,88.9,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.853
+REC_6324,Banana,Karaikal,30.1,93.7,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.94
+REC_6325,Pulses (Black Gram / Green Gram),Puducherry Urban,28.1,78.6,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.883
+REC_6326,Banana,Puducherry Urban,31.8,72.3,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.851
+REC_6327,Pulses (Black Gram / Green Gram),Karaikal,36.5,84.4,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.948
+REC_6328,Pulses (Black Gram / Green Gram),Karaikal,35.4,89.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.957
+REC_6329,Tomato,Bahour,29.0,82.7,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.825
+REC_6330,Banana,Villianur,30.8,90.0,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.957
+REC_6331,Banana,Villianur,33.1,94.2,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.977
+REC_6332,Chilli,Bahour,29.0,92.0,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.846
+REC_6333,Chilli,Puducherry Urban,28.1,70.7,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.854
+REC_6334,Tomato,Oulgaret,31.0,77.4,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.838
+REC_6335,Banana,Puducherry Urban,32.7,90.5,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.877
+REC_6336,Tomato,Karaikal,31.0,74.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.952
+REC_6337,Chilli,Villianur,28.7,78.7,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.94
+REC_6338,Rice,Oulgaret,36.7,91.1,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.825
+REC_6339,Pulses (Black Gram / Green Gram),Bahour,30.8,70.1,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.847
+REC_6340,Banana,Puducherry Urban,37.0,77.0,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.931
+REC_6341,Chilli,Villianur,36.2,80.2,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.965
+REC_6342,Rice,Villianur,27.7,92.5,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.96
+REC_6343,Tomato,Villianur,31.7,79.5,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.881
+REC_6344,Tomato,Villianur,32.1,71.1,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.967
+REC_6345,Tomato,Villianur,36.9,87.5,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.977
+REC_6346,Tomato,Karaikal,37.0,77.0,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.838
+REC_6347,Chilli,Karaikal,28.2,76.0,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.895
+REC_6348,Tomato,Oulgaret,30.6,77.5,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.828
+REC_6349,Banana,Bahour,35.0,84.8,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.85
+REC_6350,Rice,Karaikal,34.0,94.9,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.903
+REC_6351,Banana,Oulgaret,34.2,72.9,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.966
+REC_6352,Tomato,Puducherry Urban,27.8,93.9,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.931
+REC_6353,Banana,Puducherry Urban,31.1,74.1,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.972
+REC_6354,Rice,Oulgaret,34.7,86.9,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.857
+REC_6355,Chilli,Villianur,34.8,93.8,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.939
+REC_6356,Rice,Bahour,31.3,81.8,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.842
+REC_6357,Pulses (Black Gram / Green Gram),Puducherry Urban,32.4,81.8,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.895
+REC_6358,Banana,Puducherry Urban,33.2,70.1,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.855
+REC_6359,Banana,Karaikal,30.4,81.6,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.855
+REC_6360,Tomato,Puducherry Urban,31.8,72.2,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.838
+REC_6361,Tomato,Puducherry Urban,27.4,86.9,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.892
+REC_6362,Rice,Karaikal,35.8,92.1,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.861
+REC_6363,Rice,Oulgaret,35.6,93.9,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.958
+REC_6364,Rice,Karaikal,35.2,72.9,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.893
+REC_6365,Chilli,Villianur,34.2,83.7,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.885
+REC_6366,Rice,Bahour,35.0,87.0,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.915
+REC_6367,Pulses (Black Gram / Green Gram),Villianur,38.0,85.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.936
+REC_6368,Chilli,Bahour,33.4,90.7,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.951
+REC_6369,Banana,Villianur,32.4,72.1,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.966
+REC_6370,Rice,Puducherry Urban,27.8,79.7,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.885
+REC_6371,Rice,Oulgaret,37.3,84.8,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.881
+REC_6372,Banana,Karaikal,38.0,80.8,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.913
+REC_6373,Tomato,Puducherry Urban,27.3,79.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.902
+REC_6374,Chilli,Karaikal,27.5,89.0,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.874
+REC_6375,Banana,Bahour,34.6,78.5,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.886
+REC_6376,Rice,Oulgaret,33.4,91.0,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.91
+REC_6377,Rice,Oulgaret,38.7,75.7,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.905
+REC_6378,Banana,Bahour,27.5,70.8,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.846
+REC_6379,Tomato,Oulgaret,32.5,77.2,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.839
+REC_6380,Banana,Oulgaret,32.7,81.1,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.907
+REC_6381,Chilli,Villianur,38.5,79.7,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.874
+REC_6382,Chilli,Oulgaret,32.7,83.3,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.86
+REC_6383,Tomato,Bahour,36.9,87.7,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.901
+REC_6384,Chilli,Karaikal,37.0,83.6,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.913
+REC_6385,Tomato,Oulgaret,34.5,82.2,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.979
+REC_6386,Pulses (Black Gram / Green Gram),Puducherry Urban,36.5,81.5,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.844
+REC_6387,Rice,Oulgaret,33.5,75.7,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.966
+REC_6388,Chilli,Karaikal,27.5,88.6,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.829
+REC_6389,Rice,Bahour,38.3,73.7,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.977
+REC_6390,Banana,Bahour,32.9,83.1,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.891
+REC_6391,Tomato,Puducherry Urban,31.3,88.1,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.893
+REC_6392,Tomato,Karaikal,36.7,81.9,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.83
+REC_6393,Rice,Puducherry Urban,37.2,92.3,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.961
+REC_6394,Chilli,Oulgaret,38.7,75.5,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.942
+REC_6395,Tomato,Villianur,35.3,73.4,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.877
+REC_6396,Rice,Villianur,29.5,93.9,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.98
+REC_6397,Rice,Villianur,35.9,90.9,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.843
+REC_6398,Banana,Puducherry Urban,36.2,91.1,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.834
+REC_6399,Pulses (Black Gram / Green Gram),Karaikal,31.9,71.7,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.838
+REC_6400,Chilli,Oulgaret,35.4,70.2,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.959
+REC_6401,Rice,Bahour,36.5,87.7,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.832
+REC_6402,Banana,Bahour,30.4,90.1,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.885
+REC_6403,Chilli,Oulgaret,37.1,83.7,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.825
+REC_6404,Chilli,Villianur,34.8,73.1,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.9
+REC_6405,Pulses (Black Gram / Green Gram),Karaikal,34.5,71.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.859
+REC_6406,Banana,Oulgaret,36.6,83.8,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.843
+REC_6407,Banana,Bahour,28.6,85.7,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.94
+REC_6408,Rice,Bahour,36.4,87.9,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.963
+REC_6409,Rice,Oulgaret,38.3,72.1,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.952
+REC_6410,Tomato,Puducherry Urban,37.1,77.8,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.963
+REC_6411,Tomato,Puducherry Urban,31.5,93.4,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.839
+REC_6412,Chilli,Puducherry Urban,38.2,91.1,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.842
+REC_6413,Chilli,Villianur,35.0,94.2,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.972
+REC_6414,Rice,Oulgaret,32.7,85.9,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.837
+REC_6415,Rice,Villianur,32.5,75.2,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.879
+REC_6416,Rice,Oulgaret,32.0,90.6,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.854
+REC_6417,Tomato,Puducherry Urban,36.6,88.9,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.883
+REC_6418,Pulses (Black Gram / Green Gram),Villianur,30.8,86.1,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.934
+REC_6419,Banana,Oulgaret,30.4,79.2,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.838
+REC_6420,Chilli,Karaikal,28.2,87.2,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.966
+REC_6421,Rice,Karaikal,38.4,70.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.873
+REC_6422,Banana,Oulgaret,32.6,94.1,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.928
+REC_6423,Banana,Puducherry Urban,33.3,94.4,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.823
+REC_6424,Rice,Bahour,29.2,80.9,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.875
+REC_6425,Banana,Puducherry Urban,31.5,70.0,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.923
+REC_6426,Tomato,Puducherry Urban,33.6,90.7,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.867
+REC_6427,Tomato,Karaikal,37.8,87.8,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.917
+REC_6428,Banana,Karaikal,27.7,93.9,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.946
+REC_6429,Pulses (Black Gram / Green Gram),Villianur,38.6,71.9,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.856
+REC_6430,Pulses (Black Gram / Green Gram),Puducherry Urban,34.5,89.5,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.844
+REC_6431,Banana,Karaikal,34.7,90.2,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.874
+REC_6432,Rice,Puducherry Urban,35.3,87.3,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.9
+REC_6433,Tomato,Puducherry Urban,38.5,83.2,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.9
+REC_6434,Chilli,Bahour,33.6,74.5,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.91
+REC_6435,Banana,Oulgaret,27.6,91.1,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.947
+REC_6436,Banana,Karaikal,38.5,74.9,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.979
+REC_6437,Pulses (Black Gram / Green Gram),Puducherry Urban,29.6,81.5,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.848
+REC_6438,Pulses (Black Gram / Green Gram),Karaikal,37.0,88.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.932
+REC_6439,Chilli,Bahour,38.6,79.8,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.944
+REC_6440,Rice,Villianur,35.0,74.1,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.943
+REC_6441,Rice,Oulgaret,27.1,78.9,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.857
+REC_6442,Chilli,Bahour,30.9,91.2,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.835
+REC_6443,Tomato,Puducherry Urban,31.8,92.4,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.964
+REC_6444,Pulses (Black Gram / Green Gram),Villianur,32.9,82.8,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.922
+REC_6445,Chilli,Villianur,27.7,81.1,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.92
+REC_6446,Banana,Oulgaret,33.8,79.0,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.858
+REC_6447,Pulses (Black Gram / Green Gram),Oulgaret,38.7,70.7,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.94
+REC_6448,Pulses (Black Gram / Green Gram),Puducherry Urban,29.1,91.7,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.972
+REC_6449,Tomato,Villianur,32.1,78.2,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.843
+REC_6450,Chilli,Oulgaret,36.2,90.6,Bacterial Leaf Blight (Rice/Banana),Bacterial,Severe,Use resistant varieties and apply copper hydroxide spray,0.907
+REC_6451,Chilli,Puducherry Urban,30.5,84.8,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.922
+REC_6452,Banana,Bahour,38.3,82.7,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.95
+REC_6453,Banana,Bahour,36.3,78.8,Early Blight (Tomato/Chilli),Fungal,Severe,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.903
+REC_6454,Chilli,Karaikal,32.1,70.9,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.942
+REC_6455,Chilli,Puducherry Urban,27.7,79.1,Rice Blast,Fungal,Moderate,Apply tricyclazole or carbendazim spray at tillering stage,0.852
+REC_6456,Chilli,Karaikal,29.8,70.0,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.975
+REC_6457,Banana,Puducherry Urban,37.2,80.6,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.872
+REC_6458,Tomato,Villianur,29.2,79.3,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.949
+REC_6459,Chilli,Puducherry Urban,31.6,80.4,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.823
+REC_6460,Rice,Puducherry Urban,38.4,71.1,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.916
+REC_6461,Rice,Villianur,36.1,72.6,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.901
+REC_6462,Rice,Puducherry Urban,32.4,74.0,Stem Borer / Fruit Borer,Insect Pest,Low,Install pheromone traps and apply cartap hydrochloride or neem oil,0.836
+REC_6463,Pulses (Black Gram / Green Gram),Oulgaret,37.3,76.9,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.851
+REC_6464,Banana,Karaikal,28.9,73.0,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.927
+REC_6465,Rice,Puducherry Urban,31.6,74.1,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.938
+REC_6466,Rice,Villianur,36.4,73.1,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.919
+REC_6467,Chilli,Karaikal,33.7,82.5,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.905
+REC_6468,Chilli,Puducherry Urban,30.7,82.1,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.974
+REC_6469,Tomato,Karaikal,29.7,92.0,Yellow Mosaic Virus (Pulses),Viral,Severe,Control whitefly vectors using yellow sticky traps and imidacloprid,0.928
+REC_6470,Pulses (Black Gram / Green Gram),Villianur,33.0,71.8,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.97
+REC_6471,Tomato,Villianur,27.1,86.9,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.908
+REC_6472,Tomato,Oulgaret,31.2,85.5,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.937
+REC_6473,Tomato,Puducherry Urban,30.4,80.8,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.873
+REC_6474,Banana,Puducherry Urban,34.7,86.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.852
+REC_6475,Chilli,Karaikal,30.3,76.9,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.977
+REC_6476,Chilli,Bahour,29.2,94.3,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.885
+REC_6477,Pulses (Black Gram / Green Gram),Bahour,34.0,75.1,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.832
+REC_6478,Pulses (Black Gram / Green Gram),Bahour,32.8,76.7,Yellow Mosaic Virus (Pulses),Viral,Low,Control whitefly vectors using yellow sticky traps and imidacloprid,0.925
+REC_6479,Tomato,Villianur,27.9,93.8,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.835
+REC_6480,Tomato,Karaikal,28.1,83.8,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.933
+REC_6481,Pulses (Black Gram / Green Gram),Puducherry Urban,35.5,85.3,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.863
+REC_6482,Pulses (Black Gram / Green Gram),Oulgaret,29.1,72.9,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.918
+REC_6483,Tomato,Oulgaret,29.4,84.7,Yellow Mosaic Virus (Pulses),Viral,Moderate,Control whitefly vectors using yellow sticky traps and imidacloprid,0.929
+REC_6484,Rice,Puducherry Urban,31.6,93.4,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.97
+REC_6485,Banana,Puducherry Urban,37.1,74.7,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.976
+REC_6486,Pulses (Black Gram / Green Gram),Bahour,35.9,78.2,Rice Blast,Fungal,Severe,Apply tricyclazole or carbendazim spray at tillering stage,0.833
+REC_6487,Banana,Karaikal,32.2,88.1,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.914
+REC_6488,Tomato,Puducherry Urban,35.0,87.5,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.925
+REC_6489,Banana,Puducherry Urban,29.6,76.8,Early Blight (Tomato/Chilli),Fungal,Low,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.83
+REC_6490,Pulses (Black Gram / Green Gram),Villianur,29.6,84.9,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.88
+REC_6491,Pulses (Black Gram / Green Gram),Villianur,32.9,77.1,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.884
+REC_6492,Tomato,Villianur,36.2,80.7,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.948
+REC_6493,Banana,Karaikal,38.0,91.5,Rice Blast,Fungal,Low,Apply tricyclazole or carbendazim spray at tillering stage,0.946
+REC_6494,Chilli,Bahour,30.0,87.6,Bacterial Leaf Blight (Rice/Banana),Bacterial,Moderate,Use resistant varieties and apply copper hydroxide spray,0.891
+REC_6495,Tomato,Oulgaret,36.4,80.5,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.946
+REC_6496,Rice,Oulgaret,30.6,82.6,Bacterial Leaf Blight (Rice/Banana),Bacterial,Low,Use resistant varieties and apply copper hydroxide spray,0.899
+REC_6497,Banana,Puducherry Urban,36.2,80.2,Stem Borer / Fruit Borer,Insect Pest,Moderate,Install pheromone traps and apply cartap hydrochloride or neem oil,0.862
+REC_6498,Chilli,Oulgaret,36.4,93.6,Early Blight (Tomato/Chilli),Fungal,Moderate,Apply copper oxychloride (3g/L) or chlorothalonil spray,0.935
+REC_6499,Tomato,Villianur,36.7,70.2,Stem Borer / Fruit Borer,Insect Pest,Severe,Install pheromone traps and apply cartap hydrochloride or neem oil,0.891
